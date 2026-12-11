@@ -317,15 +317,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NuGet: idunno.AtProto 9.0.0-prerelease.gf0076b0581
+NuGet: idunno.AtProto 9.0.2
 License: MIT
-Source: https://www.nuget.org/packages/idunno.AtProto/9.0.0-prerelease.gf0076b0581
+Source: https://www.nuget.org/packages/idunno.AtProto/9.0.2
 (c) 2024-2026 Barry Dorrans
 Package author: Barry Dorrans
 Used by: JerryChart.Data, JerryChart.Monitor
 
 License/notice text:
-Source: https://raw.githubusercontent.com/blowdart/idunno.Bluesky/f0076b0581b6cd962ddc35907384a14946d516cb/LICENSE
+Source: https://raw.githubusercontent.com/blowdart/idunno.Bluesky/7e4fdbb68c839eb981431431fc668aa937b00750/LICENSE
 The MIT License (MIT)
 
 Copyright (c) Barry Dorrans
@@ -350,15 +350,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NuGet: idunno.Bluesky 9.0.0-prerelease.gf0076b0581
+NuGet: idunno.Bluesky 9.0.2
 License: MIT
-Source: https://www.nuget.org/packages/idunno.Bluesky/9.0.0-prerelease.gf0076b0581
+Source: https://www.nuget.org/packages/idunno.Bluesky/9.0.2
 (c) 2024-2026 Barry Dorrans
 Package author: Barry Dorrans
 Used by: JerryChart.Monitor
 
 License/notice text:
-Source: https://raw.githubusercontent.com/blowdart/idunno.Bluesky/f0076b0581b6cd962ddc35907384a14946d516cb/LICENSE
+Source: https://raw.githubusercontent.com/blowdart/idunno.Bluesky/7e4fdbb68c839eb981431431fc668aa937b00750/LICENSE
 The MIT License (MIT)
 
 Copyright (c) Barry Dorrans

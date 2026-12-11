@@ -7,8 +7,8 @@
     <PackageVersion Include="System.CommandLine" Version="3.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Telemetry.Abstractions" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.0" />
-    <PackageVersion Include="idunno.AtProto" Version="9.0.0-prerelease.gf0076b0581" />
-    <PackageVersion Include="idunno.Bluesky" Version="9.0.0-prerelease.gf0076b0581" />
+    <PackageVersion Include="idunno.AtProto" Version="9.0.2" />
+    <PackageVersion Include="idunno.Bluesky" Version="9.0.2" />
     <PackageVersion Include="idunno.Security.Ssrf" Version="5.4.0" />
     <PackageVersion Include="Aspire.Hosting.JavaScript" Version="13.6.5" />
     <PackageVersion Include="Aspire.Hosting.MySql" Version="13.6.5" />

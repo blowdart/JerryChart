@@ -1,11 +1,8 @@
-<Project Sdk="Aspire.AppHost.Sdk/13.6.5">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <ProjectReference Include="..\JerryChart.Api\JerryChart.Api.csproj" />
-    <ProjectReference Include="..\JerryChart.Monitor\JerryChart.Monitor.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting.AppHost" />
+    <PackageReference Include="Aspire.Hosting.Dotnet" />
     <PackageReference Include="Aspire.Hosting.JavaScript" />
     <PackageReference Include="Aspire.Hosting.MySql" />
     <PackageReference Include="MySqlConnector" />
@@ -19,7 +16,6 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <AspireUseCliBundle>true</AspireUseCliBundle>
     <UserSecretsId>3a4e704b-64a0-4bb2-ac91-3444a1eecdb7</UserSecretsId>
   </PropertyGroup>
 

@@ -13,6 +13,7 @@ using System.Threading.Channels;
 
 using Aspire.Hosting;
 using Aspire.Hosting.ApplicationModel;
+using Aspire.Hosting.Dotnet;
 using Aspire.Hosting.Testing;
 
 using idunno.AtProto;
@@ -44,15 +45,15 @@ public sealed partial class ApplicationTests
     {
         using var timeout = new CancellationTokenSource(TimeSpan.FromMinutes(3));
         CancellationToken cancellationToken = timeout.Token;
-        IDistributedApplicationTestingBuilder builder = await DistributedApplicationTestingBuilder.CreateAsync<Projects.JerryChart_AppHost>(
-            ["Parameters:jetstream-api-key=integration-test-unused",
-                "Parameters:mysql-password=integration-test-only-password"], cancellationToken);
+        using var testApp = new AspireTestApp();
+        IDistributedApplicationTestingBuilder builder = await testApp
+            .CreateBuilderAsync("integration-test-only-password", cancellationToken);
         EndpointAnnotation monitorEndpoint = builder.Resources.Single(resource => resource.Name == "monitor")
             .Annotations.OfType<EndpointAnnotation>().Single(endpoint => endpoint.Name == "http");
         Assert.AreEqual(8081, monitorEndpoint.TargetPort);
         Assert.IsFalse(monitorEndpoint.IsExternal,
             "The monitor's container probe endpoint must not be advertised as an external public endpoint.");
-        ProjectResource apiResource = builder.Resources.OfType<ProjectResource>().Single(resource => resource.Name == "api");
+        DotnetProjectResource apiResource = builder.Resources.OfType<DotnetProjectResource>().Single(resource => resource.Name == "api");
         builder.CreateResourceBuilder(apiResource)
             .WithEnvironment("ASPNETCORE_ENVIRONMENT", Environments.Production)
             .WithEnvironment("DOTNET_ENVIRONMENT", Environments.Production);
@@ -164,10 +165,9 @@ public sealed partial class ApplicationTests
     {
         using var timeout = new CancellationTokenSource(TimeSpan.FromMinutes(5));
         CancellationToken cancellationToken = timeout.Token;
-        IDistributedApplicationTestingBuilder builder = await DistributedApplicationTestingBuilder
-            .CreateAsync<Projects.JerryChart_AppHost>(
-                ["Parameters:jetstream-api-key=integration-test-unused",
-                    "Parameters:mysql-password=integration-test-only-password"], cancellationToken);
+        using var testApp = new AspireTestApp();
+        IDistributedApplicationTestingBuilder builder = await testApp
+            .CreateBuilderAsync("integration-test-only-password", cancellationToken);
         builder.Resources.Remove(builder.Resources.Single(resource => resource.Name == "monitor"));
 
         MySqlServerResource mysql = builder.Resources.OfType<MySqlServerResource>().Single();

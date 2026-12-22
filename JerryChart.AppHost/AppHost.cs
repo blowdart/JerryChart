@@ -1,6 +1,10 @@
 // Copyright (c) Barry Dorrans. All rights reserved.
 // Licensed under the MIT License.
 
+using Aspire.Hosting;
+using Aspire.Hosting.ApplicationModel;
+using Aspire.Hosting.Dotnet;
+
 using JerryChart.AppHost;
 
 using Microsoft.Extensions.DependencyInjection;
@@ -15,13 +19,15 @@ IResourceBuilder<MySqlDatabaseResource> database = builder.AddMySql("mysql", pas
     .WithDataVolume("jerrychart-mysql-data")
     .AddDatabase("jerrychart");
 
-IResourceBuilder<ProjectResource> api = builder.AddProject<Projects.JerryChart_Api>("api", launchProfileName: "http")
+IResourceBuilder<DotnetProjectResource> api = builder.AddDotnetProject(
+    "api", Path.Combine("..", "JerryChart.Api", "JerryChart.Api.csproj"),
+    options => options.LaunchProfileName = "http")
     .WithHttpHealthCheck("/health")
     .WithReference(database)
     .WaitFor(database);
 
 IResourceBuilder<ParameterResource> archiveKey = builder.AddParameter("jetstream-api-key", secret: true);
-builder.AddProject<Projects.JerryChart_Monitor>("monitor")
+builder.AddDotnetProject("monitor", Path.Combine("..", "JerryChart.Monitor", "JerryChart.Monitor.csproj"))
     .WithHttpEndpoint(targetPort: 8081, name: "http")
     .WithEnvironment("ASPNETCORE_URLS", "http://localhost:8081")
     .WithHttpHealthCheck("/health")

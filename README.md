@@ -294,6 +294,13 @@ dotnet run --project JerryChart.AppHost
 A global Aspire CLI installation is **not required** for this option. Aspire
 can resolve the matching orchestration bundle through the .NET SDK.
 
+For an isolated development run, set `AppHost__UsePersistentMySql=false` to
+use a disposable MySQL container without the development volume, and
+`AppHost__StartMonitor=false` to leave the monitor stopped until explicitly
+started. Both settings default to `true`. The startup smoke test uses these
+settings to verify both launch commands and migration of synthetic legacy
+user secrets without using the development database or contacting Jetstream.
+
 Open the dashboard URL printed by Aspire, then open the **web** endpoint.
 The API appears in the dashboard as **api**, and the command-line app as **monitor**.
 The frontend disables Turbopack's persistent development cache to avoid the

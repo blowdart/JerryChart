@@ -10,11 +10,14 @@
     <PackageVersion Include="idunno.AtProto" Version="9.0.2" />
     <PackageVersion Include="idunno.Bluesky" Version="9.0.2" />
     <PackageVersion Include="idunno.Security.Ssrf" Version="5.4.0" />
-    <PackageVersion Include="Aspire.Hosting.JavaScript" Version="13.6.5" />
-    <PackageVersion Include="Aspire.Hosting.MySql" Version="13.6.5" />
-    <PackageVersion Include="Aspire.Hosting.Testing" Version="13.6.5" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.JavaScript" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.MySql" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Testing" Version="17.0.2" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
     <PackageVersion Include="Nerdbank.GitVersioning" Version="3.10.94" />
-    <PackageVersion Include="Aspire.MySqlConnector" Version="13.6.5" />
+    <PackageVersion Include="Aspire.MySqlConnector" Version="17.0.2" />
     <PackageVersion Include="MySqlConnector" Version="3.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="11.0.0" />

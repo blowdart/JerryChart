@@ -9,7 +9,7 @@ and monthly charts.
 
 ![Jerry No dashboard showing reply totals, the five most-replied-to posts, a monthly reply chart, the top ten users, and processing status.](docs/images/jerrychart-website.png)
 
-Built with .NET 10, Aspire 13.6, MySQL 8.4, and Next.js with shadcn/ui and
+Built with .NET 10, Aspire 17.0, MySQL 8.4, and Next.js with shadcn/ui and
 Tailwind CSS. Historical replay resumes from durable checkpoints before
 switching to live Jetstream monitoring. Statistics reflect data recorded so
 far, not necessarily complete historical coverage.
@@ -183,7 +183,7 @@ the update may have been accepted even though its response was lost.
 | Node.js and npm | **Node 26.x**, matching CI and the frontend's Node type definitions | [Node.js](https://nodejs.org/en/download) (npm is included) |
 | Container engine | Docker running **Linux containers**, able to pull and run `mysql:8.4` | [Docker Desktop](https://docs.docker.com/desktop/) on Windows/macOS, or [Docker Engine](https://docs.docker.com/engine/install/) on Linux |
 | Git | Required to clone the repository | [Git](https://git-scm.com/downloads) |
-| Aspire CLI | **13.6+**, only required for the `aspire run` option | [Aspire CLI installation](https://aspire.dev/get-started/install-cli/) |
+| Aspire CLI | **17.0.2** to run `aspire` directly; `dotnet run` can resolve the matching CLI bundle | [Aspire CLI installation](https://aspire.dev/get-started/install-cli/) |
 | Jetstream archive API key | Required for the monitor's historical replay | [Bluesky Protocol Services account](https://bsky.network/account#api-keys-section-heading) |
 
 On Windows, install the main tools with PowerShell and WinGet:
@@ -203,11 +203,11 @@ need to be installed separately: Aspire starts it in Docker.
 For `aspire run`, install the CLI after installing .NET:
 
 ```powershell
-dotnet tool install --global Aspire.Cli --version 13.6.4
+dotnet tool install --global Aspire.Cli --version 17.0.2
 ```
 
 If already installed, use `dotnet tool update --global Aspire.Cli --version
-13.6.4`, or keep a compatible newer version. No separate Aspire workload is
+17.0.2`, or keep a compatible newer version. No separate Aspire workload is
 required. Verify the tools before starting:
 
 ```powershell
@@ -291,7 +291,15 @@ aspire run --apphost JerryChart.AppHost\JerryChart.AppHost.csproj
 dotnet run --project JerryChart.AppHost
 ```
 
-A global Aspire CLI installation is **not required** for this option.
+A global Aspire CLI installation is **not required** for this option. Aspire
+can resolve the matching orchestration bundle through the .NET SDK.
+
+For an isolated development run, set `AppHost__UsePersistentMySql=false` to
+use a disposable MySQL container without the development volume, and
+`AppHost__StartMonitor=false` to leave the monitor stopped until explicitly
+started. Both settings default to `true`. The startup smoke test uses these
+settings to verify both launch commands and migration of synthetic legacy
+user secrets without using the development database or contacting Jetstream.
 
 Open the dashboard URL printed by Aspire, then open the **web** endpoint.
 The API appears in the dashboard as **api**, and the command-line app as **monitor**.
@@ -1323,8 +1331,10 @@ threshold, and the workflow does not change required merge checks.
 
 NuGet Central Package Management is enabled in `Directory.Packages.props`.
 All explicit package versions belong there; project `PackageReference` items
-have no versions. SDK versions for Aspire and MSTest are managed separately
-under `msbuild-sdks` in `global.json`. C# is pinned to version 13.
+have no versions. The AppHost uses `Microsoft.NET.Sdk` with explicit Aspire
+hosting packages and registers .NET resources by project path. The MSTest SDK
+version is managed under `msbuild-sdks` in `global.json`. C# is pinned to version
+13.
 
 `nuget.config` restores all packages, including `idunno.AtProto`,
 `idunno.Bluesky`, and the transitive `idunno.AtProto.Types` package, from

@@ -185,15 +185,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NuGet: Aspire.Hosting.JavaScript 13.6.5
+NuGet: Aspire.Hosting.JavaScript 17.0.2
 License: MIT
-Source: https://www.nuget.org/packages/Aspire.Hosting.JavaScript/13.6.5
+Source: https://www.nuget.org/packages/Aspire.Hosting.JavaScript/17.0.2
 © Microsoft Corporation. All rights reserved.
 Package author: Microsoft
 Used by: JerryChart.AppHost
 
 License/notice text:
-Source: https://raw.githubusercontent.com/microsoft/aspire/b33d222049f1ecc3bc7257ec07b622fe550b2580/LICENSE.TXT
+Source: https://raw.githubusercontent.com/microsoft/aspire/5c94a6324b8e4ad95af4397cbd16994715a9ece7/LICENSE.TXT
 The MIT License (MIT)
 
 Copyright (c) .NET Foundation and Contributors
@@ -218,15 +218,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NuGet: Aspire.Hosting.MySql 13.6.5
+NuGet: Aspire.Hosting.MySql 17.0.2
 License: MIT
-Source: https://www.nuget.org/packages/Aspire.Hosting.MySql/13.6.5
+Source: https://www.nuget.org/packages/Aspire.Hosting.MySql/17.0.2
 © Microsoft Corporation. All rights reserved.
 Package author: Microsoft
 Used by: JerryChart.AppHost
 
 License/notice text:
-Source: https://raw.githubusercontent.com/microsoft/aspire/b33d222049f1ecc3bc7257ec07b622fe550b2580/LICENSE.TXT
+Source: https://raw.githubusercontent.com/microsoft/aspire/5c94a6324b8e4ad95af4397cbd16994715a9ece7/LICENSE.TXT
 The MIT License (MIT)
 
 Copyright (c) .NET Foundation and Contributors
@@ -251,15 +251,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NuGet: Aspire.Hosting.Testing 13.6.5
+NuGet: Aspire.Hosting.Testing 17.0.2
 License: MIT
-Source: https://www.nuget.org/packages/Aspire.Hosting.Testing/13.6.5
+Source: https://www.nuget.org/packages/Aspire.Hosting.Testing/17.0.2
 © Microsoft Corporation. All rights reserved.
 Package author: Microsoft
 Used by: JerryChart.Tests
 
 License/notice text:
-Source: https://raw.githubusercontent.com/microsoft/aspire/b33d222049f1ecc3bc7257ec07b622fe550b2580/LICENSE.TXT
+Source: https://raw.githubusercontent.com/microsoft/aspire/5c94a6324b8e4ad95af4397cbd16994715a9ece7/LICENSE.TXT
 The MIT License (MIT)
 
 Copyright (c) .NET Foundation and Contributors
@@ -284,15 +284,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NuGet: Aspire.MySqlConnector 13.6.5
+NuGet: Aspire.MySqlConnector 17.0.2
 License: MIT
-Source: https://www.nuget.org/packages/Aspire.MySqlConnector/13.6.5
+Source: https://www.nuget.org/packages/Aspire.MySqlConnector/17.0.2
 © Microsoft Corporation. All rights reserved.
 Package author: Microsoft
 Used by: JerryChart.Data
 
 License/notice text:
-Source: https://raw.githubusercontent.com/microsoft/aspire/b33d222049f1ecc3bc7257ec07b622fe550b2580/LICENSE.TXT
+Source: https://raw.githubusercontent.com/microsoft/aspire/5c94a6324b8e4ad95af4397cbd16994715a9ece7/LICENSE.TXT
 The MIT License (MIT)
 
 Copyright (c) .NET Foundation and Contributors
@@ -1891,14 +1891,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-NuGet SDK: Aspire.AppHost.Sdk 13.6.5
+NuGet: Aspire.Hosting.AppHost 17.0.2
 License: MIT
-Source: https://www.nuget.org/packages/Aspire.AppHost.Sdk/13.6.5
+Source: https://www.nuget.org/packages/Aspire.Hosting.AppHost/17.0.2
 © Microsoft Corporation. All rights reserved.
+Package author: Microsoft
 Used by: JerryChart.AppHost
 
 License/notice text:
-Source: https://raw.githubusercontent.com/microsoft/aspire/b33d222049f1ecc3bc7257ec07b622fe550b2580/LICENSE.TXT
+Source: https://raw.githubusercontent.com/microsoft/aspire/5c94a6324b8e4ad95af4397cbd16994715a9ece7/LICENSE.TXT
 The MIT License (MIT)
 
 Copyright (c) .NET Foundation and Contributors
@@ -1911,6 +1912,67 @@ in the Software without restriction, including without limitation the rights
 to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+NuGet: Aspire.Hosting.Dotnet 17.0.2
+License: MIT
+Source: https://www.nuget.org/packages/Aspire.Hosting.Dotnet/17.0.2
+© Microsoft Corporation. All rights reserved.
+Package author: Microsoft
+Used by: JerryChart.AppHost
+
+License/notice text:
+Source: https://raw.githubusercontent.com/microsoft/aspire/5c94a6324b8e4ad95af4397cbd16994715a9ece7/LICENSE.TXT
+The MIT License (MIT)
+
+Copyright (c) .NET Foundation and Contributors
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+NuGet: YamlDotNet 18.1.2
+License: MIT
+Source: https://www.nuget.org/packages/YamlDotNet/18.1.2
+Package author: Antoine Aubry
+Used by: JerryChart.AppHost
+
+License/notice text:
+Source: https://raw.githubusercontent.com/aaubry/YamlDotNet/96e95091cd4f554fe0e6b5adfdd78032aed87272/LICENSE.txt
+Copyright (c) 2008, 2009, 2010, 2011, 2012, 2013, 2014 Antoine Aubry and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.

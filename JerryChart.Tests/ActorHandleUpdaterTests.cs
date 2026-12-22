@@ -70,10 +70,9 @@ public sealed class ActorHandleUpdaterTests
         using var timeout = CancellationTokenSource.CreateLinkedTokenSource(TestContext.CancellationToken);
         timeout.CancelAfter(TimeSpan.FromMinutes(3));
         CancellationToken token = timeout.Token;
-        IDistributedApplicationTestingBuilder builder = await DistributedApplicationTestingBuilder
-            .CreateAsync<Projects.JerryChart_AppHost>(
-                ["Parameters:jetstream-api-key=integration-test-unused",
-                    "Parameters:mysql-password=handle-visibility-isolated-test"], token);
+        using var testApp = new AspireTestApp();
+        IDistributedApplicationTestingBuilder builder = await testApp
+            .CreateBuilderAsync("handle-visibility-isolated-test", token);
         foreach (IResource resource in builder.Resources.Where(resource =>
             resource.Name is "api" or "monitor" or "web" or "web-installer").ToArray())
         {

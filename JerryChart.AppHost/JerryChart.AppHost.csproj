@@ -10,6 +10,8 @@
     <PackageReference Include="Aspire.Hosting.MySql" />
     <PackageReference Include="MySqlConnector" />
     <PackageReference Include="Nerdbank.GitVersioning" />
+    <!-- Remove once Aspire resolves a version patched for GHSA-r5w3-c3gf-w53h. -->
+    <PackageReference Include="YamlDotNet" />
   </ItemGroup>
 
   <PropertyGroup>
